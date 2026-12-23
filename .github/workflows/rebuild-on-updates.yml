@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   check:
-    uses: dadatuputi/bwgc_workflows/.github/workflows/check-for-updates.yml@963cb5b625672614aa06cc2d28521a2cb54b7038 # v1.2.0
+    uses: dadatuputi/bwgc_workflows/.github/workflows/check-for-updates.yml@c145312a86522d38b75bd0b33f4610cde9ef9351 # v1.3.0
 
   build:
     needs: check
@@ -31,6 +31,6 @@ jobs:
     # on its own, so this fires only during genuinely quiet stretches.
     needs: check
     if: needs.check.outputs.needs_build == 'false'
-    uses: dadatuputi/bwgc_workflows/.github/workflows/keepalive.yml@963cb5b625672614aa06cc2d28521a2cb54b7038 # v1.2.0
+    uses: dadatuputi/bwgc_workflows/.github/workflows/keepalive.yml@c145312a86522d38b75bd0b33f4610cde9ef9351 # v1.3.0
     permissions:
       contents: write
