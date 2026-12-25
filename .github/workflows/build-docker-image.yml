@@ -27,7 +27,7 @@ on:
 
 jobs:
   build:
-    uses: dadatuputi/bwgc_workflows/.github/workflows/build-image.yml@8e74d81208556169ea920b0c3742dbbf65ae5451 # v1.3.4
+    uses: dadatuputi/bwgc_workflows/.github/workflows/build-image.yml@89a60848c5ba78d2d4c54c0da6254b0b22903472 # PR 18 test
     with:
       test-image: bwgc_vaultwarden:test
     permissions:
